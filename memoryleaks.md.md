@@ -33,13 +33,13 @@
     - Всплеск в первые 10 секунд игры связан с инициализацией слушателей событий и созданием начальных данных. После этого сборщик мусора стабилизировал память.  
     - Частота работы сборщика мусора (каждые 2.5 секунды) указывает на нормальное поведение для такого типа приложения.
 
-    ![Performance](./performance.png)
+    ![Performance](https://github.com/Waldo33/middle.game.praktikum.yandex/blob/feature/memoryleaks/docs/performance.png)
 
 3. Lighthouse
 
     Перфоманс главной страницы игрока по метрикам Google Lighthouse составил 92 балла:
 
-    ![Lighthouse](./lighthouse.png)
+    ![Lighthouse](https://github.com/Waldo33/middle.game.praktikum.yandex/blob/feature/memoryleaks/docs/lighthouse.png)
 
 ## Правки
 
