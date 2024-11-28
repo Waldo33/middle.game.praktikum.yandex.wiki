@@ -1,1 +1,10 @@
-Welcome to the middle.game.praktikum.yandex wiki!
+# Проект "Нейронавты"
+
+## Документация
+
+- [Игровой движок](engine.md) - Описание игрового движка
+- [Сценарий игры](scenario.md) - Разработка сценария игры
+
+## Видеообзор прогресса и нововведений
+
+- https://www.loom.com/share/73f857389bae40f4b7ce39a939eaef35?sid=fbe2ea0c-9cfc-46fa-94ba-e73d930ecc75
